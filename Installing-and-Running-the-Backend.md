@@ -4,7 +4,7 @@
 
 * After you have installed ..., navigate to
 
-    <img src="" alt="" width="200"/>
+    `<img src="" alt="" width="200"/>`
 
 * Do ...
   * If you have any issues ..., try "..."
