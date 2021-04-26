@@ -13,7 +13,7 @@ VSCode has an "Extensions" tab on the sidebar, where there are many different av
 * Download the LTS version
 * Follow the prompts, do not check the Tools for Native Modules checkbox
 
-    <img src="https://i.imgur.com/2t4ulNM.png" alt="drawing" width="200"/>
+    <img src="https://i.imgur.com/2t4ulNM.png" alt="NodeJS" width="200"/>
 
 * Make sure you completely close and reopen VSCode after you have installed NodeJS to refresh the built-in terminal
 
@@ -21,7 +21,7 @@ VSCode has an "Extensions" tab on the sidebar, where there are many different av
 
 * After you have installed the app, navigate over to the Source Control tab
 
-    <img src="https://i.imgur.com/27ql5EG.png" alt="drawing" width="200"/> or press Ctrl + Shift + G
+    <img src="https://i.imgur.com/27ql5EG.png" alt="Source Control Tab" width="200"/> or press Ctrl + Shift + G
 
 * Select "Clone Repository"
 * Paste the HTTPS clone address from this [repository](https://github.com/Micbran/utdesign-training-verification-system) (found under "Code" on the top right)
