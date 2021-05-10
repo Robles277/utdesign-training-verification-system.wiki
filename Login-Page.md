@@ -44,5 +44,3 @@
 `utdesign-training-verification-system\training-verification-ui\src\app\views\student\student.component.html`
 * **Description:** This is a simple text field that indicates the purpose of the asterisk.
 * **Additional Desired Feature:** N/A
-
-## For information regarding the next steps after the student successfully logs in, or the student login modal, see login-modal
