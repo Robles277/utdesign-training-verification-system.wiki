@@ -1,9 +1,9 @@
 ## **Installing Spring Tool Suite**
 
-* Install spring tool suite from their [website](https://spring.io/tools)
-   * If you have issues running the .jar, make sure that you install the latest [runtime environment](https://www.java.com/en/download/manual.jsp)
-* The download will show up as a percent on the top left of your screen
-* Restart your computer
+* Install SpringToolSuite from their [website](https://spring.io/tools)
+   * If you have issues running the .jar, make sure that you install the latest Java [runtime environment](https://www.java.com/en/download/manual.jsp)
+* The download will show up as a tiny Java window on the top-left of your screen.
+* Restart your computer once the installation is finished.
 * Launch SpringToolSuite4.exe, located in the folder that is extracted from the .jar that you ran from your installation
    * Alternatively, you can simply use the windows search bar to search 'springtoolsuite4'
 
@@ -12,6 +12,7 @@
 * You can install MySQL Workbench [here](https://www.mysql.com/products/workbench/)
 * After installing, simply set up a local connection, as long as you have MySQL set up on your computer
    * For information regarding that, click [here](https://www.mysql.com/downloads/)
+* You'll likely also want to install other MySQL tools, MySQL Server will allow you to run a local instance of the database.
 
 ## **Configuring the project in Spring Tool Suite**
 
