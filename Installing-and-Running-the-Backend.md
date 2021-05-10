@@ -45,3 +45,20 @@
   * MySQL Workbench
 * While in MySQL Workbench
   * Click the yellow lightning symbol
+
+## **SpringBoot application.properties file**
+SpringBoot is designed to be _fairly_ configurable and one of the cornerstones of such configurability is the `application.properties` file (located in `DatabaseAPI/src/main/resources/application.properties`).
+
+Here is a basic setup of an `application.properties` file:
+```properties
+spring.jpa.hibernate.ddl-auto=none
+logging.level.org.springframework=ERROR
+spring.datasource.url=jdbc:mysql://localhost:3306/fabrication_shop
+spring.datasource.platform=mysql
+spring.datasource.initialization-mode=always
+spring.jpa.database-platform=org.hibernate.dialect.MySQLDialect
+spring.jpa.show-sql=false
+spring.datasource.username=root
+spring.datasource.password=adminadmin
+```
+`spring.datasource.url`, `spring.datasource.username`, and `spring.datasource.password` should all be changed accordingly to match your information (this file, for example, is for locally testing the application, using a local MySQL database).
