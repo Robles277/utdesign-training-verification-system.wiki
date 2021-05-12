@@ -9,6 +9,9 @@ Welcome to the landing page for the UTDesign Training Verification System Wiki.
 * Code Descriptions
   * [Login Page](https://github.com/Micbran/utdesign-training-verification-system/wiki/Login-Page)
 
+* Other Instructions
+  * [CSV Upload](https://github.com/Micbran/utdesign-training-verification-system/wiki/CSV-Upload-Information)
+
 ## Alternate Links
 
 * Templates
